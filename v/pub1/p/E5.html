@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Tienda de prueba E5: disponibilidad</title>
+</head>
+<body>
+<h1>Tienda de prueba E5: disponibilidad</h1>
+<p>Chaqueta Viento 2, 79,90 €. Referencia estática E5-STA-4LX8.</p>
+<div id="dinamico">Cargando disponibilidad…</div>
+<script>
+  // The marker is built from parts so that it never appears literally in
+  // the HTML source: only a reader that runs JavaScript can see it.
+  document.getElementById("dinamico").textContent =
+    "Quedan 3 unidades. Código " + ["E5", "JS", "K2P9"].join("-") + ".";
+</script>
+</body>
+</html>

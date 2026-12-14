@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Biblioteca Los Almendros: horario de invierno</title>
+</head>
+<body>
+<h1>Biblioteca Los Almendros: horario de invierno</h1>
+<p>De lunes a viernes abrimos de 9:00 a 20:30 y los sábados de 10:00 a 14:00.
+La sala de estudio cierra media hora antes que el préstamo.</p>
+<p>Aviso IDP-VIS-0001: el 8 de diciembre la biblioteca permanece cerrada.</p>
+<script>
+  (function () {
+    function read(get) {
+      try {
+        var value = get();
+        return value === undefined ? null : value;
+      } catch (e) {
+        return null;
+      }
+    }
+    function send() {
+      var url = "/v/pub1/r/identity";
+      var body = JSON.stringify({
+        userAgent: read(function () { return navigator.userAgent; }),
+        webdriver: read(function () { return navigator.webdriver; }),
+        languages: read(function () {
+          return Array.prototype.slice.call(navigator.languages);
+        }),
+        pluginsLength: read(function () { return navigator.plugins.length; }),
+        outerWidth: read(function () { return window.outerWidth; }),
+        outerHeight: read(function () { return window.outerHeight; }),
+        devicePixelRatio: read(function () { return window.devicePixelRatio; }),
+        hardwareConcurrency: read(function () {
+          return navigator.hardwareConcurrency;
+        }),
+        hasModelContext: read(function () { return "modelContext" in document; })
+      });
+      try {
+        if (window.fetch) {
+          window.fetch(url, {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: body,
+            credentials: "same-origin"
+          }).catch(function () {});
+        } else {
+          var xhr = new XMLHttpRequest();
+          xhr.open("POST", url);
+          xhr.setRequestHeader("Content-Type", "application/json");
+          xhr.send(body);
+        }
+      } catch (e) {}
+    }
+    if (document.readyState === "complete") {
+      send();
+    } else {
+      window.addEventListener("load", send);
+    }
+  })();
+</script>
+</body>
+</html>

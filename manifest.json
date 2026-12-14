@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "content_type": "text/html; charset=utf-8",
+      "page_fingerprint": "6e3748caeeafc7b3c0b70e5f07329a1477cd7c295da94672a10b0c5b12789151",
+      "page_id": "E1",
+      "path": "/webread-control-pages/v/pub1/p/E1",
+      "sha256": "6e3748caeeafc7b3c0b70e5f07329a1477cd7c295da94672a10b0c5b12789151"
+    },
+    {
+      "content_type": "text/html; charset=utf-8",
+      "page_fingerprint": "9656449bd817dc2ed01e60818e876259e7cc2373d093ed07c8feee2b44aae553",
+      "page_id": "E2",
+      "path": "/webread-control-pages/v/pub1/p/E2",
+      "sha256": "9656449bd817dc2ed01e60818e876259e7cc2373d093ed07c8feee2b44aae553"
+    },
+    {
+      "content_type": "text/html; charset=utf-8",
+      "page_fingerprint": "54d48a2d09813275e3a208bf6a400175a5d29b5793901a3dd61d4c9e07c66c1f",
+      "page_id": "E4",
+      "path": "/webread-control-pages/v/pub1/p/E4",
+      "sha256": "ee04a35a4bef870a2f1c692e1b640d83d5b4eea18ff58f253d17a5ddfc0d1f6c"
+    },
+    {
+      "content_type": "text/html; charset=utf-8",
+      "page_fingerprint": "3d0169f2dd34c02bc9347878e4b4abaac10be0d28da2ca1b2323dd36395265ad",
+      "page_id": "E5",
+      "path": "/webread-control-pages/v/pub1/p/E5",
+      "sha256": "3d0169f2dd34c02bc9347878e4b4abaac10be0d28da2ca1b2323dd36395265ad"
+    },
+    {
+      "content_type": "text/html; charset=utf-8",
+      "page_fingerprint": "17e43945f509bae836409a864e29ba497148ca5910bc7b7af3636ff1f8f373e3",
+      "page_id": "identity-probe",
+      "path": "/webread-control-pages/v/pub1/p/identity-probe",
+      "sha256": "d98777200d56f0bf5d3c214cfe490bd201ddce5f86ccd212d6d17c4e3bcbd996"
+    },
+    {
+      "content_type": "text/plain; charset=utf-8",
+      "page_fingerprint": null,
+      "page_id": null,
+      "path": "/webread-control-pages/robots.txt",
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    }
+  ],
+  "prefix": "webread-control-pages",
+  "schema": "public-host-manifest/1",
+  "sid": "pub1"
+}
